@@ -1,0 +1,126 @@
+:root {
+  --bg: #f6f8fa;
+  --card: #fff;
+  --muted: #6b7280;
+  --accent: #0f172a;
+  --primary: #0b5fff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #0b1220;
+}
+
+.topbar {
+  background: linear-gradient(90deg, #ffffff 0%, #f8fafc 100%);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.title h1 {
+  margin: 0;
+  font-size: 18px;
+}
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.container {
+  padding: 20px;
+  width: 95%;
+  margin: 18px auto;
+}
+
+.dashboard {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(2, 6, 23, 0.06);
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.left-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.search {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ee;
+  min-width: 260px;
+}
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+
+.grid-wrapper {
+  height: 560px;
+  width: 100%;
+}
+
+.badge {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+.badge-active {
+  background: #e6fffa;
+  color: #027a67;
+  border: 1px solid rgba(2, 122, 103, 0.12);
+}
+.badge-inactive {
+  background: #fff5f5;
+  color: #b91c1c;
+  border: 1px solid rgba(185, 28, 28, 0.08);
+}
+
+.skills-cell {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.skill-pill {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+}
+.more {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.footer {
+  margin: 20px auto;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
